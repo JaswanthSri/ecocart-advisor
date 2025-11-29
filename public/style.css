@@ -1,0 +1,33 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+header {
+  background: #0f766e;
+  color: #fff;
+  padding: 1rem 2rem;
+}
+main {
+  padding: 1.5rem 2rem;
+}
+.product-card {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+.product-card h3 {
+  margin-top: 0;
+}
+.product-card button {
+  padding: 0.5rem 1rem;
+  background: #16a34a;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.product-card button:hover {
+  background: #15803d;
+}

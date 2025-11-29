@@ -1,0 +1,34 @@
+[
+  {
+    "id": "tshirt_regular",
+    "name": "Regular T-Shirt",
+    "category": "tshirt",
+    "material": "polyester",
+    "weightKg": 0.25,
+    "baseEmissionFactor": 12
+  },
+  {
+    "id": "tshirt_organic",
+    "name": "Organic Cotton T-Shirt",
+    "category": "tshirt",
+    "material": "organic_cotton",
+    "weightKg": 0.25,
+    "baseEmissionFactor": 6
+  },
+  {
+    "id": "shipping_express",
+    "name": "Express Shipping",
+    "category": "shipping",
+    "material": "air",
+    "weightKg": 0,
+    "baseEmissionFactor": 0.008
+  },
+  {
+    "id": "shipping_standard",
+    "name": "Standard Shipping",
+    "category": "shipping",
+    "material": "ground",
+    "weightKg": 0,
+    "baseEmissionFactor": 0.001
+  }
+]

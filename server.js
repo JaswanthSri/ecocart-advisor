@@ -12,7 +12,6 @@ const PORT = process.env.PORT || 3000;
 app.use(cors());
 app.use(bodyParser.json());
 
-// Simple in-memory store for offsets (demo only)
 const offsets = [];
 let lastProductForOffset = null;
 
@@ -51,7 +50,6 @@ app.post('/api/carbon/calculate', (req, res) => {
   const weight = product.weightKg || 0;
   const base = product.baseEmissionFactor || 0;
 
-  // Simple model: manufacturing + shipping
   const manufacturing = base * weight;
   const shippingFactor =
     product.category === 'shipping' ? product.baseEmissionFactor : 0.0002;
@@ -59,7 +57,7 @@ app.post('/api/carbon/calculate', (req, res) => {
 
   const kgCO2 = Number((manufacturing + shipping).toFixed(2));
 
-  // Simple equivalence: 0.0082 kg per smartphone full charge approx
+  //0.0082 kg per smartphone full charge approx
   const smartphones = Math.round(kgCO2 / 0.0082);
 
   res.json({
@@ -251,7 +249,7 @@ app.get('/api/widget/visitor', (req, res) => {
 
 let recommendMode = false;
 
-// Very simple email check for demo
+// Very email check
 function looksLikeEmail(str) {
   return str.includes('@') && str.includes('.');
 }
@@ -456,8 +454,7 @@ async function handleCarbonForProduct(productId, res) {
   }
 }
 
-
-// (Optional) standalone recommendation helper (not used now, but kept)
+//not used
 async function handleRecommendation(productId, res) {
   try {
     const response = await axios.post(
